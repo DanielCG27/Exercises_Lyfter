@@ -1,0 +1,8 @@
+Date,Title,Amount,Category,Type
+07/12/2026,Lunch,1000.0,Food,income
+07/12/2026,Transport,-500.0,Food,expense
+06/12/2026,Uber,2000.0,Food,income
+
+Total income,3000.0
+Total expenses,500.0
+Net balance,2500.0
